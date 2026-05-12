@@ -1,0 +1,17 @@
+{
+  "name": "movie-guide-app",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "prestart": "kill-port 4000 5173 5174 5175 5176 5177 5178 5179 5180 5181 5182 || true",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "kill-port": "^2.0.1"
+  }
+}
